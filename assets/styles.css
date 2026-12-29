@@ -1013,6 +1013,8 @@ dialog.lightbox::backdrop {
 
 .showcase-copy {
   flex: 1 1 320px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .showcase-copy h2 {
@@ -1033,7 +1035,8 @@ dialog.lightbox::backdrop {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  flex-shrink: 0;
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* ---------- Attribution & Footer ---------- */
@@ -1217,6 +1220,10 @@ dialog.lightbox::backdrop {
 
   .header-cta {
     display: none;
+  }
+
+  .showcase-band {
+    padding: 1.5rem;
   }
 }
 
