@@ -16,11 +16,13 @@
       privacyPageDesc:
         'Privacy Policy for Mneme: no accounts, no ads, no analytics, and 100% on-device speech recognition.',
       skipToContent: 'Skip to content',
+      navPreview: 'Screenshots',
       navHowItWorks: 'How it works',
       navFeatures: 'Features',
       navPrivacy: 'Privacy',
       navHome: 'Overview',
       openWebApp: 'Open Web App',
+      tryWebDemo: 'Try Web Demo',
       downloadAndroid: 'Download Android APK',
       toggleThemeAria: 'Toggle light and dark theme',
       langSwitchAria: 'Language switcher',
@@ -44,6 +46,24 @@
       demoGradeGood: 'Good',
       demoGradeEasy: 'Easy',
       demoControlAria: 'Interactive recitation demonstration',
+
+      previewEyebrow: 'Inside the app',
+      previewTitle: 'Two panes on desktop, calm focus on mobile',
+      previewLead:
+        'Real captures from Mneme in its bookish Classic theme. Toggle EN/RU or Light/Dark above to inspect each view.',
+      previewDesktopAlt:
+        'Mneme desktop two-pane view showing search results for The Raven on the left and Edgar Allan Poe\'s poem in the serif reader on the right',
+      previewDesktopCaption:
+        'Desktop two-pane workspace: search results beside the distraction-free reader (The Raven, Edgar Allan Poe).',
+      previewMobileAlt:
+        'Mneme mobile library search showing filter presets and matching poems for The Raven',
+      previewMobileCaption:
+        'Mobile library view: quick filter presets and instant search across downloaded classics.',
+      previewZoomDesktopAria: 'Enlarge desktop screenshot',
+      previewZoomMobileAria: 'Enlarge mobile screenshot',
+      previewHint:
+        'Click any screenshot to inspect at full size. Switches automatically with EN/RU and Light/Dark.',
+      lightboxCloseAria: 'Close full-size screenshot',
 
       howEyebrow: 'How it works',
       howTitle: 'From first reading to effortless recall',
@@ -82,12 +102,9 @@
       feat6Body:
         'Choose Modern or bookish Classic themes, Light/Dark modes, adjustable serif sizing, English and Russian UI, and a resizable two-pane layout — with no accounts, no ads, and no telemetry.',
 
-      showcaseTitle: 'Try it in your browser right now',
+      showcaseTitle: 'Try it right now',
       showcaseBody:
-        'The live web version runs directly on Cloudflare Pages with native cross-origin isolation for fast local SQLite storage and WebAssembly speech recognition. Download Android APKs from GitHub Releases anytime.',
-      showcaseQuote:
-        '“All being and existence is harmonious, in great, unceasing silence.”',
-      showcaseQuoteAuthor: 'Alexander Blok · May 17, 1901',
+        'You can try a demo right in your browser, though for the best results we recommend installing the Android app.',
 
       attrEyebrow: 'Attribution',
       attrTitle: 'Built on open poetry corpora',
@@ -168,11 +185,13 @@
       privacyPageDesc:
         'Политика конфиденциальности Mneme: без аккаунтов, без рекламы, без аналитики и со 100% локальным распознаванием речи.',
       skipToContent: 'Перейти к содержимому',
+      navPreview: 'Скриншоты',
       navHowItWorks: 'Как это работает',
       navFeatures: 'Возможности',
       navPrivacy: 'Приватность',
       navHome: 'О приложении',
       openWebApp: 'Открыть веб-версию',
+      tryWebDemo: 'Попробовать веб-демо',
       downloadAndroid: 'Скачать APK для Android',
       toggleThemeAria: 'Переключить светлую и тёмную тему',
       langSwitchAria: 'Выбор языка',
@@ -196,6 +215,24 @@
       demoGradeGood: 'Хорошо',
       demoGradeEasy: 'Легко',
       demoControlAria: 'Интерактивная демонстрация декламации',
+
+      previewEyebrow: 'Интерфейс',
+      previewTitle: 'Две панели на компьютере, тишина на телефоне',
+      previewLead:
+        'Реальные снимки Mneme в книжной теме Classic. Переключайте RU/EN и светлую/тёмную тему в шапке, чтобы посмотреть все варианты.',
+      previewDesktopAlt:
+        'Двухпанельный интерфейс Mneme: слева результаты поиска по запросу «Зимнее утро», справа стихотворение Пушкина в окне чтения с антиквой',
+      previewDesktopCaption:
+        'Двухпанельный режим на компьютере: результаты поиска рядом с чистым окном чтения («Зимнее утро», А. С. Пушкин).',
+      previewMobileAlt:
+        'Мобильная библиотека Mneme с фильтрами и результатами поиска по запросу «Зимнее утро»',
+      previewMobileCaption:
+        'Мобильная библиотека: быстрые фильтры и мгновенный поиск по загруженной классике.',
+      previewZoomDesktopAria: 'Увеличить скриншот десктоп-версии',
+      previewZoomMobileAria: 'Увеличить скриншот мобильной версии',
+      previewHint:
+        'Нажмите на любой скриншот, чтобы рассмотреть его крупнее. Язык и тема меняются автоматически.',
+      lightboxCloseAria: 'Закрыть полноразмерный скриншот',
 
       howEyebrow: 'Как это работает',
       howTitle: 'От первого чтения до свободного воспроизведения',
@@ -234,12 +271,9 @@
       feat6Body:
         'Темы Modern и книжная Classic, светлый и тёмный режимы, настройка размера антиквы, интерфейс RU/EN и двухпанельный режим — без аккаунтов, рекламы и телеметрии.',
 
-      showcaseTitle: 'Попробуйте прямо в браузере',
+      showcaseTitle: 'Попробуйте прямо сейчас',
       showcaseBody:
-        'Живая веб-версия размещена на Cloudflare Pages с нативными заголовками cross-origin isolation для быстрого локального SQLite и WebAssembly-распознавания речи. Свежие Android APK доступны в GitHub Releases.',
-      showcaseQuote:
-        '«Всё бытие и сущее согласно / В великой, непрестанной тишине.»',
-      showcaseQuoteAuthor: 'Александр Блок · 17 мая 1901',
+        'Можно попробовать демо прямо в браузере, но для лучших результатов установите приложение для Android.',
 
       attrEyebrow: 'Источники',
       attrTitle: 'На основе открытых поэтических корпусов',
@@ -376,6 +410,39 @@
     window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  var activeLightboxShot = null;
+
+  function updateScreenshots() {
+    var base = 'assets/screenshots/';
+    var desktopImg = document.getElementById('shot-desktop');
+    var mobileImg = document.getElementById('shot-mobile');
+    if (desktopImg) {
+      desktopImg.setAttribute('src', base + 'desktop-' + currentLang + '-' + currentTheme + '.webp');
+    }
+    if (mobileImg) {
+      mobileImg.setAttribute('src', base + 'mobile-' + currentLang + '-' + currentTheme + '.webp');
+    }
+    var dialog = document.getElementById('screenshot-lightbox');
+    if (dialog && dialog.open && activeLightboxShot) {
+      syncLightboxContent(activeLightboxShot);
+    }
+  }
+
+  function syncLightboxContent(shotKind) {
+    var dict = TRANSLATIONS[currentLang];
+    var sourceImg = document.getElementById(shotKind === 'mobile' ? 'shot-mobile' : 'shot-desktop');
+    var lightboxImg = document.getElementById('lightbox-img');
+    var lightboxCaption = document.getElementById('lightbox-caption');
+    if (sourceImg && lightboxImg) {
+      lightboxImg.setAttribute('src', sourceImg.getAttribute('src') || '');
+      lightboxImg.setAttribute('alt', sourceImg.getAttribute('alt') || '');
+    }
+    if (lightboxCaption) {
+      lightboxCaption.textContent =
+        shotKind === 'mobile' ? dict.previewMobileCaption : dict.previewDesktopCaption;
+    }
+  }
+
   function applyTheme(theme) {
     currentTheme = theme === 'dark' ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', currentTheme);
@@ -389,6 +456,7 @@
         currentTheme === 'dark' ? 'true' : 'false'
       );
     }
+    updateScreenshots();
   }
 
   function renderDemoStanza() {
@@ -538,11 +606,21 @@
       }
     }
 
+    var altNodes = document.querySelectorAll('[data-i18n-alt]');
+    for (var k = 0; k < altNodes.length; k++) {
+      var altEl = altNodes[k];
+      var altKey = altEl.getAttribute('data-i18n-alt');
+      if (altKey && Object.prototype.hasOwnProperty.call(dict, altKey)) {
+        altEl.setAttribute('alt', dict[altKey]);
+      }
+    }
+
     var enBtn = document.getElementById('lang-en');
     var ruBtn = document.getElementById('lang-ru');
     if (enBtn) enBtn.setAttribute('aria-pressed', currentLang === 'en' ? 'true' : 'false');
     if (ruBtn) ruBtn.setAttribute('aria-pressed', currentLang === 'ru' ? 'true' : 'false');
 
+    updateScreenshots();
     renderDemoStanza();
     updateDemoButton();
   }
@@ -579,6 +657,34 @@
         } else {
           startDemo();
         }
+      });
+    }
+
+    var dialog = document.getElementById('screenshot-lightbox');
+    var closeBtn = document.getElementById('lightbox-close');
+    var triggers = document.querySelectorAll('[data-lightbox-shot]');
+    if (dialog && typeof dialog.showModal === 'function') {
+      for (var t = 0; t < triggers.length; t++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            activeLightboxShot = btn.getAttribute('data-lightbox-shot') || 'desktop';
+            syncLightboxContent(activeLightboxShot);
+            dialog.showModal();
+          });
+        })(triggers[t]);
+      }
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          dialog.close();
+        });
+      }
+      dialog.addEventListener('click', function (event) {
+        if (event.target === dialog) {
+          dialog.close();
+        }
+      });
+      dialog.addEventListener('close', function () {
+        activeLightboxShot = null;
       });
     }
   }

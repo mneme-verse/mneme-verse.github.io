@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mneme — Memorize poetry by heart, offline</title>
   <meta name="description" content="Open-source poetry memorization app for Android and the Web with FSRS spaced repetition and 100% offline voice recitation.">
-  <meta name="theme-color" content="#253668">
+  <meta name="theme-color" content="#661B2A">
   <link rel="canonical" href="https://mneme-verse.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mneme — Memorize poetry by heart, offline">
@@ -40,6 +40,7 @@
       </a>
 
       <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#preview" data-i18n="navPreview">Screenshots</a>
         <a href="#how-it-works" data-i18n="navHowItWorks">How it works</a>
         <a href="#features" data-i18n="navFeatures">Features</a>
         <a href="privacy/" data-i18n="navPrivacy">Privacy</a>
@@ -135,6 +136,60 @@
       </div>
     </section>
 
+    <section class="section" id="preview">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" data-i18n="previewEyebrow">Inside the app</p>
+          <h2 data-i18n="previewTitle">Two panes on desktop, calm focus on mobile</h2>
+          <p data-i18n="previewLead">Real captures from Mneme in its bookish Classic theme. Toggle EN/RU or Light/Dark above to inspect each view.</p>
+        </header>
+
+        <div class="screenshots-stage">
+          <figure class="shot-card shot-desktop">
+            <div class="shot-desktop-shell">
+              <div class="shot-chrome" aria-hidden="true">
+                <div class="shot-dots"><span></span><span></span><span></span></div>
+                <span class="shot-url">mneme-07u.pages.dev</span>
+              </div>
+              <button type="button" class="shot-trigger" data-lightbox-shot="desktop" data-i18n-aria="previewZoomDesktopAria" aria-label="Enlarge desktop screenshot">
+                <img
+                  id="shot-desktop"
+                  src="assets/screenshots/desktop-en-light.webp"
+                  data-i18n-alt="previewDesktopAlt"
+                  alt="Mneme desktop two-pane view showing search results for The Raven on the left and Edgar Allan Poe's poem in the serif reader on the right"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </button>
+            </div>
+            <figcaption class="shot-caption" data-i18n="previewDesktopCaption">Desktop two-pane workspace: search results beside the distraction-free reader (The Raven, Edgar Allan Poe).</figcaption>
+          </figure>
+
+          <figure class="shot-card shot-mobile">
+            <div class="shot-phone-shell">
+              <button type="button" class="shot-trigger" data-lightbox-shot="mobile" data-i18n-aria="previewZoomMobileAria" aria-label="Enlarge mobile screenshot">
+                <img
+                  id="shot-mobile"
+                  src="assets/screenshots/mobile-en-light.webp"
+                  data-i18n-alt="previewMobileAlt"
+                  alt="Mneme mobile library search showing filter presets and matching poems for The Raven"
+                  width="780"
+                  height="1688"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </button>
+            </div>
+            <figcaption class="shot-caption" data-i18n="previewMobileCaption">Mobile library view: quick filter presets and instant search across downloaded classics.</figcaption>
+          </figure>
+        </div>
+
+        <p class="preview-hint" data-i18n="previewHint">Click any screenshot to inspect at full size. Switches automatically with EN/RU and Light/Dark.</p>
+      </div>
+    </section>
+
     <section class="section" id="how-it-works">
       <div class="container">
         <header class="section-header">
@@ -212,20 +267,16 @@
       <div class="container">
         <div class="showcase-band">
           <div class="showcase-copy">
-            <h2 data-i18n="showcaseTitle">Try it in your browser right now</h2>
+            <h2 data-i18n="showcaseTitle">Try it right now</h2>
             <p data-i18n="showcaseBody">
-              The live web version runs directly on Cloudflare Pages with native cross-origin isolation for fast local SQLite storage and WebAssembly speech recognition. Download Android APKs from GitHub Releases anytime.
+              You can try a demo right in your browser, though for the best results we recommend installing the Android app.
             </p>
-            <div class="showcase-actions">
-              <a class="btn btn-primary" id="showcase-open-web" href="https://mneme-07u.pages.dev" data-i18n="openWebApp">Open Web App</a>
-              <a class="btn btn-secondary" id="showcase-download-apk" href="https://github.com/mneme-verse/mneme/releases" data-i18n="downloadAndroid">Download Android APK</a>
-            </div>
           </div>
 
-          <blockquote class="showcase-aside">
-            <span data-i18n="showcaseQuote">“All being and existence is harmonious, in great, unceasing silence.”</span>
-            <footer data-i18n="showcaseQuoteAuthor">Alexander Blok · May 17, 1901</footer>
-          </blockquote>
+          <div class="showcase-actions">
+            <a class="btn btn-primary" id="showcase-download-apk" href="https://github.com/mneme-verse/mneme/releases" data-i18n="downloadAndroid">Download Android APK</a>
+            <a class="btn btn-secondary" id="showcase-open-web" href="https://mneme-07u.pages.dev" data-i18n="tryWebDemo">Try Web Demo</a>
+          </div>
         </div>
       </div>
     </section>
@@ -262,6 +313,14 @@
       </nav>
     </div>
   </footer>
+
+  <dialog class="lightbox" id="screenshot-lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" data-i18n-aria="lightboxCloseAria" aria-label="Close full-size screenshot">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </dialog>
 
   <script src="assets/site.js" defer></script>
 </body>
